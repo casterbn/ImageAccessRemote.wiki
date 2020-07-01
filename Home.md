@@ -1,2 +1,2 @@
-[gpsposicon_rect.png]( http://www.markus-bader.de/MB-Freeware/gpsposicon_rect.png)Welcome to the ImageAccessRemote wiki!
-http://www.markus-bader.de/MB-Freeware/gpsposicon_rect.png
+Welcome to the ImageAccessRemote wiki!
+[gpsposicon_rect.png](https://raw.githubusercontent.com/casterbn/ImageAccessRemote/master/gpsposition_rect.png)
